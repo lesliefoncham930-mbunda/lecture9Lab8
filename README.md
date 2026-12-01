@@ -1,3 +1,5 @@
+<img width="667" height="593" alt="lab8" src="https://github.com/user-attachments/assets/4d9d4c07-f12e-40c1-a278-ec5b9a9cc351" />
+
 # lecture9Lab8
 # Lab 8 – Hybrid Computer Vision Pipeline (Traditional + AI)
 
